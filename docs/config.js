@@ -130,5 +130,82 @@ const config = {
         'Überdachte Terrasse, Grill, vier Bäder',
       ],
     },
+    {
+      id: 'villa-karla',
+      title: 'Villa Karla',
+      description: 'Krmed bei Bale',
+      url: 'https://www.fewo-direkt.de/ferienwohnung-ferienhaus/p5501536?chkin=2027-06-19&chkout=2027-06-26&adults=5',
+      price: 1670,
+      photos: [
+        ['./images/karla-1.jpg', 'Privater Pool der Villa Karla'],
+        ['./images/karla-2.jpg', 'Innenbereich der Villa Karla'],
+        ['./images/karla-3.jpg', 'Außenbereich der Villa Karla'],
+      ],
+      details: [
+        'Ganze Villa',
+        '120 m² Wohnfläche',
+        'Privater Pool',
+        {
+          text: '16 Minuten zum Meer',
+          routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=Krmed+24b%2C+Bale%2C+Croatia&destination=Restaurant+Viking%2C+Limski+kanal%2C+Croatia&travelmode=driving',
+        },
+        {
+          text: '22 Minuten zum Badestrand',
+          routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=Krmed+24b%2C+Bale%2C+Croatia&destination=Barbariga+Beach%2C+Croatia&travelmode=driving',
+        },
+        'Komplett eingezäunter Garten',
+        'Tischtennis, Badminton, Spielplatz und Grill',
+      ],
+    },
+    {
+      id: 'villa-monkodonja',
+      title: 'Villa Monkodonja',
+      description: 'Rovinj',
+      url: 'https://www.fewo-direkt.de/ferienwohnung-ferienhaus/p2676019?chkin=2027-06-19&chkout=2027-06-26&adults=5',
+      price: 1793,
+      photos: [
+        ['./images/monkodonja-1.webp', 'Pool und überdachte Terrasse der Villa Monkodonja'],
+        ['./images/monkodonja-2.webp', 'Essbereich der Villa Monkodonja'],
+        ['./images/monkodonja-3.webp', 'Schlafzimmer der Villa Monkodonja'],
+      ],
+      details: [
+        'Ganze Villa',
+        '85 m² Wohnfläche',
+        'Privater Pool',
+        {
+          text: '15 Minuten zum Meer',
+          routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=45.073118%2C13.696146&destination=Cisterna+Beach%2C+Rovinj%2C+Croatia&travelmode=driving',
+        },
+        'Komplett eingezäunter Garten',
+        'Überdachte Terrasse und Grill',
+      ],
+    },
+    {
+      id: 'ferienhaus-julia',
+      title: 'Ferienhaus Julia',
+      description: 'Smoljanci bei Svetvinčenat',
+      url: 'https://www.fewo-direkt.de/ferienwohnung-ferienhaus/p2951126?chkin=2027-06-19&chkout=2027-06-26&adults=5',
+      price: 1299,
+      photos: [
+        ['./images/julia-1.jpg', 'Pool des Ferienhauses Julia'],
+        ['./images/julia-2.jpg', 'Außenansicht des Ferienhauses Julia'],
+        ['./images/julia-3.jpg', 'Essbereich des Ferienhauses Julia'],
+      ],
+      details: [
+        'Ganzes Ferienhaus',
+        'Ca. 120 m² Wohnfläche',
+        'Privater Pool',
+        {
+          text: 'Ca. 19 Minuten zum Meer',
+          routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=Smoljanci%2C+Croatia&destination=Restaurant+Viking%2C+Limski+kanal%2C+Croatia&travelmode=driving',
+        },
+        {
+          text: 'Ca. 27 Minuten zum Badestrand',
+          routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=Smoljanci%2C+Croatia&destination=Barbariga+Beach%2C+Croatia&travelmode=driving',
+        },
+        'Eingezäunter Garten',
+        'Tischtennis, vier Fahrräder, Basketballkorb und Grill',
+      ],
+    },
   ],
 };
