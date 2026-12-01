@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="Stimmt gemeinsam über eure Ferienwohnung ab.">
+  <title>Ferienwohnungen · fewokratie</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./config.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="brand">fewokratie</p>
+      <h1>Ferienwohnungen zur Wahl</h1>
+      <p class="trip">19.–26. Juni 2027 · 7 Nächte · 5 Personen</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="preview-notice" class="preview-notice" hidden></p>
+    <section id="results-step" aria-labelledby="results-heading">
+      <h2 id="results-heading" tabindex="-1">Abstimmungsergebnisse</h2>
+      <ul id="results" class="results"></ul>
+      <p id="results-status" class="status" role="status"></p>
+      <div class="actions">
+        <button id="vote" type="button">Abstimmen</button>
+        <button id="retry" class="secondary" type="button" hidden>Erneut laden</button>
+      </div>
+    </section>
+
+    <section id="name-step" aria-labelledby="name-heading" hidden>
+      <h2 id="name-heading" tabindex="-1">Wer stimmt ab?</h2>
+      <form id="choose-voter" class="identity">
+        <label for="voter">Dein Name</label>
+        <select id="voter" name="voter" required>
+          <option value="">Namen auswählen</option>
+        </select>
+        <div class="actions">
+          <button type="submit">Weiter</button>
+          <button id="back-to-results" class="secondary" type="button">Zurück</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="ballot-step" aria-labelledby="ballot-heading" hidden>
+      <h2 id="ballot-heading" tabindex="-1"></h2>
+      <p class="instruction">Markiere alle Unterkünfte, die für dich infrage kommen.</p>
+      <button id="back-to-name" class="secondary name-back" type="button">Name ändern</button>
+      <form id="ballot">
+        <fieldset id="options" aria-labelledby="ballot-heading"></fieldset>
+        <div class="submit-bar">
+          <p id="vote-status" class="status" role="status"></p>
+          <button id="save" type="submit" disabled>0 Stimmen abgeben</button>
+        </div>
+      </form>
+    </section>
+    <noscript>Bitte aktiviere JavaScript, um abzustimmen.</noscript>
+  </main>
+</body>
+</html>
