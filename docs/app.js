@@ -71,7 +71,7 @@ for (const option of config.options) {
       route.target = '_blank';
       route.rel = 'noopener noreferrer';
       route.textContent = '(Route)';
-      route.setAttribute('aria-label', `Route von ${option.title} zum Meer in Google Maps (neuer Tab)`);
+      route.setAttribute('aria-label', `Google-Maps-Route für ${option.title} · ${detail.text} (neuer Tab)`);
       item.append(' ', route);
     }
     details.append(item);

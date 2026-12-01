@@ -42,7 +42,11 @@ const config = {
         '110 m² Wohnfläche',
         'Privater Pool',
         {
-          text: '32 Minuten zum Meer',
+          text: '19 Minuten zum Meer',
+          routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=Radeti%C4%87i+75c%2C+Croatia&destination=Restaurant+Viking%2C+Limski+kanal%2C+Croatia&travelmode=driving',
+        },
+        {
+          text: '32 Minuten zum Badestrand',
           routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=Radeti%C4%87i+75c%2C+Croatia&destination=Pla%C5%BEa+Puntica%2C+Funtana%2C+Croatia&travelmode=driving',
         },
         'Umzäunter Garten',
@@ -88,7 +92,11 @@ const config = {
         '130 m² Wohnfläche',
         'Privater Pool',
         {
-          text: '31 Minuten zum Meer',
+          text: '20 Minuten zum Meer',
+          routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=Haus+Korin%2C+Svetvin%C4%8Denat%2C+Croatia&destination=Restaurant+Viking%2C+Limski+kanal%2C+Croatia&travelmode=driving',
+        },
+        {
+          text: '31 Minuten zum Badestrand',
           routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=Haus+Korin%2C+Svetvin%C4%8Denat%2C+Croatia&destination=Barbariga+Beach%2C+Croatia&travelmode=driving',
         },
         'Komplett eingezäunter Garten',
@@ -111,7 +119,11 @@ const config = {
         '200 m² Wohnfläche',
         'Privater Pool',
         {
-          text: '29 Minuten zum Meer',
+          text: '21 Minuten zum Meer',
+          routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=Villa+Speranza%2C+Raponji%2C+Croatia&destination=Restaurant+Viking%2C+Limski+kanal%2C+Croatia&travelmode=driving',
+        },
+        {
+          text: '29 Minuten zum Badestrand',
           routeUrl: 'https://www.google.com/maps/dir/?api=1&origin=Villa+Speranza%2C+Raponji%2C+Croatia&destination=Barbariga+Beach%2C+Croatia&travelmode=driving',
         },
         'Komplett eingezäunter Garten',
