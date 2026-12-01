@@ -62,7 +62,18 @@ for (const option of config.options) {
   details.className = 'details';
   for (const detail of option.details) {
     const item = document.createElement('li');
-    item.textContent = detail;
+    if (typeof detail === 'string') {
+      item.textContent = detail;
+    } else {
+      item.textContent = detail.text;
+      const route = document.createElement('a');
+      route.href = detail.routeUrl;
+      route.target = '_blank';
+      route.rel = 'noopener noreferrer';
+      route.textContent = '(Route)';
+      route.setAttribute('aria-label', `Route von ${option.title} zum Meer in Google Maps (neuer Tab)`);
+      item.append(' ', route);
+    }
     details.append(item);
   }
   card.append(details);

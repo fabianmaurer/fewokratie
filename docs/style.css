@@ -135,7 +135,9 @@ fieldset { display: grid; gap: .85rem; min-inline-size: 0; border: 0; padding: 0
 .card p { margin: .55rem 0 0; }
 .card .price { margin-top: .75rem; font-weight: 750; }
 .details { margin: .65rem 0 .25rem; padding-left: 1.25rem; }
-.card a { color: var(--blue); display: inline-flex; align-items: center; min-height: 2.75rem; }
+.card a { color: var(--blue); }
+.card > a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.details a { white-space: nowrap; }
 .choice {
   min-height: 3rem;
   display: flex;
