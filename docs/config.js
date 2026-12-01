@@ -31,7 +31,7 @@ const config = {
       title: 'Apartment Kata with Private Pool',
       description: 'Radetići',
       url: 'https://www.booking.com/hotel/hr/apartment-kata-with-private-pool.de.html?checkin=2027-06-19&checkout=2027-06-26&group_adults=5&group_children=0&no_rooms=1',
-      price: 1266,
+      price: 1159,
       photos: [
         ['./images/kata-1.jpg', 'Privater Pool von Apartment Kata'],
         ['./images/kata-2.jpg', 'Schlafzimmer von Apartment Kata'],
