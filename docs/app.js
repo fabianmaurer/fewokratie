@@ -80,7 +80,7 @@ for (const option of config.options) {
   const checkbox = document.createElement('input');
   checkbox.type = 'checkbox';
   checkbox.setAttribute('aria-label', `Stimme für ${option.title}`);
-  label.append(checkbox, 'Kommt für mich infrage');
+  label.append(checkbox, 'Find ich super');
 
   card.append(label);
   options.append(card);
